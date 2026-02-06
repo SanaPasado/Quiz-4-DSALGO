@@ -1,0 +1,86 @@
+.create-card {
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.create-card .card-header {
+  padding: 25px;
+  background: linear-gradient(135deg, #28a745 0%, #1e7e34 100%);
+  border: none;
+}
+
+.create-card .card-header h3 {
+  font-weight: 700;
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.create-card .card-body {
+  padding: 40px;
+  background-color: white;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.form-input {
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  padding: 12px 16px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.form-input:focus {
+  border-color: #28a745;
+  box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25);
+}
+
+.form-input.is-invalid {
+  border-color: #dc3545;
+}
+
+.form-input.is-invalid:focus {
+  border-color: #dc3545;
+  box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+}
+
+.btn-submit {
+  padding: 12px 30px;
+  font-weight: 600;
+  border-radius: 6px;
+  min-width: 140px;
+  transition: all 0.3s ease;
+}
+
+.btn-submit:hover:not(:disabled) {
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3);
+  transform: translateY(-2px);
+}
+
+.btn-submit:disabled {
+  cursor: not-allowed;
+}
+
+.text-danger {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.invalid-feedback {
+  display: block;
+  color: #dc3545;
+  font-size: 0.875rem;
+  margin-top: 5px;
+}
+
+.text-warning {
+  color: #ffc107 !important;
+  font-size: 0.9rem;
+}

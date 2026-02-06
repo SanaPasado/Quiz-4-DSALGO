@@ -1,0 +1,119 @@
+.project-detail-card {
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.project-detail-card h1 {
+  color: #2c3e50;
+  font-weight: 700;
+  font-size: 2rem;
+}
+
+.project-detail-card .text-muted {
+  font-size: 1rem;
+  color: #7f8c8d !important;
+  line-height: 1.6;
+}
+
+.project-info {
+  border-top: 1px solid #dee2e6;
+  padding-top: 20px;
+}
+
+.info-col {
+  margin-bottom: 20px;
+}
+
+.info-col h6 {
+  font-weight: 600;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.info-value {
+  font-size: 1rem;
+  color: #2c3e50;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Tasks Card */
+.tasks-card {
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.tasks-card .card-header {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #dee2e6;
+  padding: 20px;
+}
+
+.tasks-card h4 {
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.tasks-table {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.tasks-table thead th {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #dee2e6;
+  color: #2c3e50;
+  font-weight: 600;
+  padding: 16px 12px;
+  vertical-align: middle;
+}
+
+.task-row {
+  border-bottom: 1px solid #dee2e6;
+  transition: background-color 0.2s ease;
+}
+
+.task-row:hover {
+  background-color: #f8f9fa;
+}
+
+.task-name {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.task-description {
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #7f8c8d;
+  font-size: 0.85rem;
+}
+
+.task-description:hover {
+  white-space: normal;
+  overflow: visible;
+}
+
+.task-row td {
+  padding: 16px 12px;
+  vertical-align: middle;
+}
+
+/* No Tasks Message */
+.tasks-card .p-4 {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+}
+
+.tasks-card .text-muted {
+  font-size: 1rem;
+  color: #7f8c8d !important;
+}
